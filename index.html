@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Flappy Bird JS</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="game-wrapper">
+        <div id="score">0</div>
+        <div id="game-container">
+            <img  id="bird"></img>
+        </div>
+        <div id="start-message">Нажмите ПРОБЕЛ, чтобы начать</div>
+    </div>
+    <script src="script.js"></script>
+</body>
+</html>
+
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <form> action="" id="quizForm"</form>
+    </form>
+    <h3 id="result"></h3>
+    <script>
+        {
+            const answer1={q1: '5', q2: '1', q3: '3' };
+            const answer2={q1: '3', q2: '1', q3: '3' };
+            const answer3={q1: '2', q2: '0', q3: '2' };
+            let score=0;
+            const form=document.getElementById('quizForm');
+            const data=new FormData(form)
+            if(data.get('q1')==answer1.q1){|score++}
+            if(data.get('q2')==answer1.q2){score++}
+            if(data.get('q3')==answer1.q3){score++}
+
+            if(data.get('q1')==answer2.q1){score--}
+            if(data.get('q2')==answer2.q2){score--}
+            if(data.get('q3')==answer2.q3){score--}
+
+            if(data.get('q1')==answer3.q1){score--}
+            if(data.get('q2')==answer3.q2){score++}
+            if(data.get('q3')==answer3.q3){score++}
+            if(score== 3){document.getElementById}('result').innerText="результат"
+
+
+        }
+    </script>
+
+
+</body>
+</html>
